@@ -1,5 +1,7 @@
-polars
-numpy
-matplotlib
-statsmodels
-scikit-learn
+polars==2.1.0
+numpy==2.5.5
+matplotlib==3.11.2
+statsmodels==0.15.0
+scikit-learn==1.9.1
+nltk==3.10.4
+ipython==9.18.1
