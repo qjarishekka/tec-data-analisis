@@ -11,5 +11,5 @@ lab05/task/__pycache__/
 lab06/task/.cache/
 lab06/task/.ipynb_checkpoints/
 lab06/task/glove*.txt
-lab06/task/texts/*.csv
+lab06/task/texts/*
 lab06/teoria/~$*
