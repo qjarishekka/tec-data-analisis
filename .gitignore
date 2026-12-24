@@ -13,3 +13,9 @@ lab06/task/.ipynb_checkpoints/
 lab06/task/glove*.txt
 lab06/task/texts/*
 lab06/teoria/~$*
+
+# Caché local y respaldo de modelos de lab08
+lab08/task/.cache/
+lab08_cache.rar
+lab08/archive/
+lab08/task/__pycache__/
